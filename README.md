@@ -20,6 +20,7 @@ Scarica lo zip dall'ultima versione nella sezione [Releases](../../releases/late
 
 | Unofficial Patch | Traduzione |
 |---|---|
+| 12.0.15 (`VTMBup120.15.exe`) | [v1.1.2](../../releases/tag/v1.1.2) |
 | 12.0.14 (`VTMBup120.14.exe`) | [v1.1.1](../../releases/tag/v1.1.1) |
 | 12.0.13 (`VTMBup120.13.exe`) | [v1.1.0](../../releases/tag/v1.1.0) |
 | 12.0.9 (`VTMBup120.9.exe`) | [v1.0.0-r2](../../releases/tag/v1.0.0-r2) |
@@ -42,7 +43,7 @@ L'installer non è firmato digitalmente: Windows (SmartScreen) può mostrare "ap
 Per controllare lo zip in PowerShell:
 
 ```powershell
-Get-FileHash .\VTMB_Traduzione_Italiana_v1.1.1.zip -Algorithm SHA256
+Get-FileHash .\VTMB_Traduzione_Italiana_v1.1.2.zip -Algorithm SHA256
 ```
 
 ## Disinstallazione
